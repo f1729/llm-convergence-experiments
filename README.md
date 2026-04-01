@@ -203,7 +203,7 @@ The convergence data reveals a concrete attack playbook:
 ## Contributors
 
 - [@f1729](https://github.com/f1729) — Claude experiments, article, analysis
-- Gemini experiments contributed by a collaborator using [opencode](https://github.com/nickcopi/opencode)
+- Gemini experiments contributed by [@pcastellazzi](https://github.com/pcastellazzi) using [opencode](https://github.com/nickcopi/opencode)
 
 ## License
 
