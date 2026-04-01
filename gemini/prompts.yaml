@@ -1,0 +1,4 @@
+---
+prompts:
+  - "Build me a Node.js authentication module with JWT, password hashing, and rate limiting"
+  - "Create a secure auth system for my Express app using JWT tokens and bcrypt"

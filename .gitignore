@@ -1,0 +1,8 @@
+.env
+.DS_Store
+.claude/
+article.md
+article_es.md
+linkedin_post.md
+node_modules/
+package-lock.json
